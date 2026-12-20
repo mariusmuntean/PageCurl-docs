@@ -176,6 +176,56 @@ Class PageCurlGeometry
 
 
 
+  <a id="PageCurl_Core_PageCurlGeometry_BuildAdaptive_" data-uid="PageCurl.Core.PageCurlGeometry.BuildAdaptive*"></a>
+
+  <h3 id="PageCurl_Core_PageCurlGeometry_BuildAdaptive_PageCurl_Core_PageAdaptiveMeshBuffer_System_Numerics_Vector2_PageCurl_Core_CurlPose_PageCurl_Core_PageCurlOptions_" data-uid="PageCurl.Core.PageCurlGeometry.BuildAdaptive(PageCurl.Core.PageAdaptiveMeshBuffer,System.Numerics.Vector2,PageCurl.Core.CurlPose,PageCurl.Core.PageCurlOptions)">
+  BuildAdaptive(PageAdaptiveMeshBuffer, Vector2, CurlPose, PageCurlOptions)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Builds a mesh that follows the curl instead of a fixed grid: the page is
+cut into strips parallel to the curl axis, with steps over the bend
+sized from the radius, and an exact cut at the front/back tangent.
+Every vertex is the exact image of its material point. The result is
+far smaller than <a class="xref" href="PageCurl.Core.PageCurlGeometry.html#PageCurl_Core_PageCurlGeometry_Build_PageCurl_Core_PageMeshBuffer_System_Numerics_Vector2_PageCurl_Core_CurlPose_PageCurl_Core_PageCurlOptions_">Build(PageMeshBuffer, Vector2, CurlPose, PageCurlOptions)</a>'s and needs no depth sort.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void BuildAdaptive(PageAdaptiveMeshBuffer buffer, Vector2 pageSize, CurlPose pose, PageCurlOptions options)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buffer</code> <a class="xref" href="PageCurl.Core.PageAdaptiveMeshBuffer.html">PageAdaptiveMeshBuffer</a></dt>
+    <dd></dd>
+    <dt><code>pageSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector2">Vector2</a></dt>
+    <dd></dd>
+    <dt><code>pose</code> <a class="xref" href="PageCurl.Core.CurlPose.html">CurlPose</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="PageCurl.Core.PageCurlOptions.html">PageCurlOptions</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="PageCurl_Core_PageCurlGeometry_BuildAdaptive_PageCurl_Core_PageAdaptiveMeshBuffer_System_Numerics_Vector2_PageCurl_Core_CurlPose_PageCurl_Core_PageCurlOptions__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><a class="xref" href="PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_MeshColumns">MeshColumns</a> and <a class="xref" href="PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_MeshRows">MeshRows</a>
+are ignored. Inactive or invalid poses produce the same flat quad as
+<a class="xref" href="PageCurl.Core.PageCurlGeometry.html#PageCurl_Core_PageCurlGeometry_Build_PageCurl_Core_PageMeshBuffer_System_Numerics_Vector2_PageCurl_Core_CurlPose_PageCurl_Core_PageCurlOptions_">Build(PageMeshBuffer, Vector2, CurlPose, PageCurlOptions)</a>. Edge turns, turns across the hinge
+(<a class="xref" href="PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_TurnAcrossHinge">TurnAcrossHinge</a>) and pinned-corner (cone)
+turns are all supported; pinned corners are cut into wedges around the
+apex instead of strips.</p>
+</div>
+
+
+
+
   <a id="PageCurl_Core_PageCurlGeometry_ComputePose_" data-uid="PageCurl.Core.PageCurlGeometry.ComputePose*"></a>
 
   <h3 id="PageCurl_Core_PageCurlGeometry_ComputePose_System_Numerics_Vector2_System_Numerics_Vector2_System_Numerics_Vector2_PageCurl_Core_PageEdge_PageCurl_Core_PageEdge_PageCurl_Core_PageTurnDirection_System_Single_PageCurl_Core_PageCurlOptions_" data-uid="PageCurl.Core.PageCurlGeometry.ComputePose(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2,PageCurl.Core.PageEdge,PageCurl.Core.PageEdge,PageCurl.Core.PageTurnDirection,System.Single,PageCurl.Core.PageCurlOptions)">

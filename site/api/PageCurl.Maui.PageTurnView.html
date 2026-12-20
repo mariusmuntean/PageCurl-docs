@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class PageTurnView | PageCurl.Maui ">
       
-      <meta name="description" content="A GPU-backed MAUI view that renders a draggable page curl using SkiaSharp. The images are supplied as SKImage instances so applications can own and cache their decoding pipeline.">
+      <meta name="description" content="A GPU-backed MAUI view that renders a draggable page curl using SkiaSharp. The images are supplied as SKImage instances so applications can own and cache their decoding pipeline. With  it can also draw on the CPU; see .">
       <link rel="icon" href="../images/logo.svg">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -85,7 +85,9 @@ Class PageTurnView
 
   <div class="markdown summary"><p>A GPU-backed MAUI view that renders a draggable page curl using SkiaSharp.
 The images are supplied as SKImage instances so applications can own and
-cache their decoding pipeline.</p>
+cache their decoding pipeline. With
+<a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a> it can also draw on
+the CPU; see <a class="xref" href="PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_RenderBackend">RenderBackend</a>.</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -707,6 +709,37 @@ cache their decoding pipeline.</p>
 
 
 
+  <h3 id="PageCurl_Maui_PageTurnView_ActiveRenderBackendProperty" data-uid="PageCurl.Maui.PageTurnView.ActiveRenderBackendProperty">
+  ActiveRenderBackendProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Identifies the read-only <a class="xref" href="PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveRenderBackend">ActiveRenderBackend</a> property.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly BindableProperty ActiveRenderBackendProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableproperty">BindableProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="PageCurl_Maui_PageTurnView_BackImageProperty" data-uid="PageCurl.Maui.PageTurnView.BackImageProperty">
   BackImageProperty
   
@@ -947,6 +980,71 @@ cache their decoding pipeline.</p>
 
 
 
+  <h3 id="PageCurl_Maui_PageTurnView_GpuApiProperty" data-uid="PageCurl.Maui.PageTurnView.GpuApiProperty">
+  GpuApiProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Selects the graphics API of the GPU surface when the app registers the
+PageCurl handler with <a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a>.
+Without that handler this property has no effect.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly BindableProperty GpuApiProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableproperty">BindableProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PageCurl_Maui_PageTurnView_LightingQualityProperty" data-uid="PageCurl.Maui.PageTurnView.LightingQualityProperty">
+  LightingQualityProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Selects how turning pages are lit. <a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Shader">Shader</a>
+adds a GPU lighting effect; the software backend always shades per vertex.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly BindableProperty LightingQualityProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableproperty">BindableProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="PageCurl_Maui_PageTurnView_LockedAnchorProperty" data-uid="PageCurl.Maui.PageTurnView.LockedAnchorProperty">
   LockedAnchorProperty
   
@@ -1097,6 +1195,37 @@ cache their decoding pipeline.</p>
 
 
 
+  <h3 id="PageCurl_Maui_PageTurnView_PreferHighRefreshRateProperty" data-uid="PageCurl.Maui.PageTurnView.PreferHighRefreshRateProperty">
+  PreferHighRefreshRateProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Identifies the <a class="xref" href="PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_PreferHighRefreshRate">PreferHighRefreshRate</a> bindable property.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly BindableProperty PreferHighRefreshRateProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableproperty">BindableProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="PageCurl_Maui_PageTurnView_PreviousPageImageProperty" data-uid="PageCurl.Maui.PageTurnView.PreviousPageImageProperty">
   PreviousPageImageProperty
   
@@ -1138,6 +1267,39 @@ cache their decoding pipeline.</p>
 
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly BindableProperty ReduceMotionProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableproperty">BindableProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PageCurl_Maui_PageTurnView_RenderBackendProperty" data-uid="PageCurl.Maui.PageTurnView.RenderBackendProperty">
+  RenderBackendProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Selects how the view draws when the app registers the PageCurl handler
+with <a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a>. Without that
+handler the view always draws on the GPU and this property has no effect.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly BindableProperty RenderBackendProperty</code></pre>
   </div>
 
 
@@ -1219,6 +1381,112 @@ cache their decoding pipeline.</p>
 
   <h2 class="section" id="properties">Properties
 </h2>
+
+
+  <a id="PageCurl_Maui_PageTurnView_ActiveLightingQuality_" data-uid="PageCurl.Maui.PageTurnView.ActiveLightingQuality*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_ActiveLightingQuality" data-uid="PageCurl.Maui.PageTurnView.ActiveLightingQuality">
+  ActiveLightingQuality
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the lighting this view draws with: <a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Shader">Shader</a>
+when it is requested (directly or through <a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Auto">Auto</a>),
+the view draws on the GPU and the lighting effect compiled; otherwise
+<a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Vertex">Vertex</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageLightingQuality ActiveLightingQuality { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Maui.PageLightingQuality.html">PageLightingQuality</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PageCurl_Maui_PageTurnView_ActiveRenderBackend_" data-uid="PageCurl.Maui.PageTurnView.ActiveRenderBackend*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_ActiveRenderBackend" data-uid="PageCurl.Maui.PageTurnView.ActiveRenderBackend">
+  ActiveRenderBackend
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the backend that draws this view: <a class="xref" href="PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Gpu">Gpu</a>
+or <a class="xref" href="PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Software">Software</a>. It changes when the PageCurl
+handler hosts a different surface, including a GPU fallback, and raises
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.maui.controls.bindableobject.propertychanged">PropertyChanged</a>. Without the PageCurl
+handler it stays <a class="xref" href="PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Gpu">Gpu</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageRenderBackend ActiveRenderBackend { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Maui.PageRenderBackend.html">PageRenderBackend</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PageCurl_Maui_PageTurnView_ActiveTessellation_" data-uid="PageCurl.Maui.PageTurnView.ActiveTessellation*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_ActiveTessellation" data-uid="PageCurl.Maui.PageTurnView.ActiveTessellation">
+  ActiveTessellation
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the mesh this view draws: <a class="xref" href="PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Grid">Grid</a> or
+<a class="xref" href="PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Adaptive">Adaptive</a>, with
+<a class="xref" href="PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Auto">Auto</a> in <a class="xref" href="PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_Tessellation">Tessellation</a>
+resolved to the library default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageMeshTessellation ActiveTessellation { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Core.PageMeshTessellation.html">PageMeshTessellation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
 
 
   <a id="PageCurl_Maui_PageTurnView_BackImage_" data-uid="PageCurl.Maui.PageTurnView.BackImage*"></a>
@@ -1501,6 +1769,43 @@ cache their decoding pipeline.</p>
 
 
 
+  <a id="PageCurl_Maui_PageTurnView_GpuApi_" data-uid="PageCurl.Maui.PageTurnView.GpuApi*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_GpuApi" data-uid="PageCurl.Maui.PageTurnView.GpuApi">
+  GpuApi
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the graphics API of the GPU surface:
+<a class="xref" href="PageCurl.Maui.PageGpuApi.html#PageCurl_Maui_PageGpuApi_Auto">Auto</a> (the default) keeps SkiaSharp's own GPU
+view; <a class="xref" href="PageCurl.Maui.PageGpuApi.html#PageCurl_Maui_PageGpuApi_Metal">Metal</a> draws through SkiaSharp's
+<code>SKMetalView</code> on iOS and Mac Catalyst. It applies while
+<a class="xref" href="PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveRenderBackend">ActiveRenderBackend</a> is <a class="xref" href="PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Gpu">Gpu</a>
+and takes effect only with <a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageGpuApi GpuApi { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Maui.PageGpuApi.html">PageGpuApi</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="PageCurl_Maui_PageTurnView_LastCanvasSize_" data-uid="PageCurl.Maui.PageTurnView.LastCanvasSize*"></a>
 
   <h3 id="PageCurl_Maui_PageTurnView_LastCanvasSize" data-uid="PageCurl.Maui.PageTurnView.LastCanvasSize">
@@ -1556,6 +1861,43 @@ zero until the view has produced its first paint frame.</p>
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="PageCurl.Core.PageViewportRect.html">PageViewportRect</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PageCurl_Maui_PageTurnView_LightingQuality_" data-uid="PageCurl.Maui.PageTurnView.LightingQuality*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_LightingQuality" data-uid="PageCurl.Maui.PageTurnView.LightingQuality">
+  LightingQuality
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets how turning pages are lit: <a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Auto">Auto</a>
+(the default) lets the library choose and currently shades per vertex,
+as earlier releases did; <a class="xref" href="PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Shader">Shader</a> adds a
+specular highlight along the bend, a soft shadow on the page underneath
+and a shadow along the turning sheet's edges, drawn on the GPU. It works
+with or without <a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageLightingQuality LightingQuality { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Maui.PageLightingQuality.html">PageLightingQuality</a></dt>
     <dd></dd>
   </dl>
 
@@ -1818,6 +2160,60 @@ zero until the view has produced its first paint frame.</p>
 
 
 
+  <a id="PageCurl_Maui_PageTurnView_PreferHighRefreshRate_" data-uid="PageCurl.Maui.PageTurnView.PreferHighRefreshRate*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_PreferHighRefreshRate" data-uid="PageCurl.Maui.PageTurnView.PreferHighRefreshRate">
+  PreferHighRefreshRate
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether turn and settle animations may run above 60 frames per
+second. <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a> (the default) caps them at 60.
+<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> lets them follow the screen's refresh rate up to 120
+frames per second; 60 Hz screens are unaffected.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool PreferHighRefreshRate { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="PageCurl_Maui_PageTurnView_PreferHighRefreshRate_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+Higher frame rates look smoother but use more battery and run the GPU
+warmer while pages move. The view draws frames only while a page turns or
+settles; an idle view draws nothing whatever this is set to.
+</p>
+<p>
+On iPhone, iOS keeps apps at 60 Hz unless the app's <code>Info.plist</code> sets
+<code>CADisableMinimumFrameDurationOnPhone</code> to <code>true</code>; without that key
+this property has no effect there. iPad and Mac do not need the key. On
+Android, frames follow the display's current refresh rate; the view does
+not ask the system to change it. iOS and Android may still lower the rate,
+for example in Low Power Mode.
+</p>
+<p>
+A change applies from the next turn or settle animation, without recreating
+the view; an animation already running keeps its rate.
+</p>
+</div>
+
+
+
+
   <a id="PageCurl_Maui_PageTurnView_PreviousPageImage_" data-uid="PageCurl.Maui.PageTurnView.PreviousPageImage*"></a>
 
   <h3 id="PageCurl_Maui_PageTurnView_PreviousPageImage" data-uid="PageCurl.Maui.PageTurnView.PreviousPageImage">
@@ -1870,6 +2266,41 @@ zero until the view has produced its first paint frame.</p>
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PageCurl_Maui_PageTurnView_RenderBackend_" data-uid="PageCurl.Maui.PageTurnView.RenderBackend*"></a>
+
+  <h3 id="PageCurl_Maui_PageTurnView_RenderBackend" data-uid="PageCurl.Maui.PageTurnView.RenderBackend">
+  RenderBackend
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the requested backend: <a class="xref" href="PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Auto">Auto</a>
+(the default) draws on the GPU and switches once to the CPU when the GPU
+surface fails. Takes effect only with
+<a class="xref" href="PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_">UsePageCurl(MauiAppBuilder)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PageRenderBackend RenderBackend { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PageCurl.Maui.PageRenderBackend.html">PageRenderBackend</a></dt>
     <dd></dd>
   </dl>
 

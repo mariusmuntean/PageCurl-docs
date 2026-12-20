@@ -117,19 +117,24 @@ Playback runs at normal speed. <a href="images/pagecurl-preview.mp4">Download th
 The <a href="spreads.html#small-reader-example">small reader example</a> supplies a complete
 five-page recipe with navigation, capture retry and the odd last page.</p>
 <h2 id="current-release-status">Current release status</h2>
-<p>Version 0.1.2 is available on NuGet.org and targets .NET 10 and MAUI 10.
-Complete packages and symbols are also attached to the
-<a href="https://github.com/mariusmuntean/PageCurl/releases/tag/v0.1.2">GitHub release</a>.
-Version 0.1.2 corrects NuGet README formatting; library behavior is unchanged from 0.1.1.
-Public APIs may change before 1.0.
-The guides and preview follow current source. The latest constructor-setting,
-spread-readiness and resize/padding fixes are included in version 0.1.1;
-upgrade from 0.1.0 to use the corrected behavior.
+<p>Version 0.2.0 targets .NET 10 and MAUI 10 and is prepared for release; until
+it is published on NuGet.org, the latest published version is 0.1.2
+(<a href="https://github.com/mariusmuntean/PageCurl/releases/tag/v0.1.2">GitHub release</a>).
+0.2.0 is additive: turns settle on the display's clock, textures upload while
+idle and Apple snapshots take one pass by default, and adaptive meshes, Metal
+on iOS and Mac Catalyst, a CPU fallback and shader lighting are opt-in
+(see <a href="platforms.html#rendering-choices">rendering choices</a>). Public APIs may
+change before 1.0. The guides and preview follow current source.
 Use the <a href="platforms.html">platform matrix</a> to distinguish build coverage from
 runtime and hardware validation. See the <a href="getting-started.html">quick start</a>
 for package installation and a working example.</p>
-<p>The sample includes Single, Spread, Content and Backside scenes, a live counter,
-local video, anchor choices, reduced motion and page-turn commands.</p>
+<p>The sample includes Single, Spread, Content, Benchmark, Peel (a sticky note
+pinned at one corner that peels to reveal an answer), Calendar (month pages
+bound at the top that flip upward), Magazine (full-bleed pictures that run
+across both pages of a spread) and Book (two public-domain chapters set into
+29 pages, with a page slider and an odd final page) scenes, page-back
+choices, a live counter, local video, anchor choices, reduced motion and
+page-turn commands.</p>
 <p>Browse the <a href="https://github.com/mariusmuntean/PageCurl">source</a> or
 <a href="https://github.com/mariusmuntean/PageCurl/issues">report an issue</a>.
 See <a href="contributing.html">contributing and validation</a> to build and test locally.

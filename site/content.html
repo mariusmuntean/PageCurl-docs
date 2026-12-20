@@ -106,12 +106,14 @@ destination images.</p>
 is not proof of a new frame when the platform adapter reports failure through
 that event.</p>
 <h2 id="video">Video</h2>
-<p>A native video layer may not appear in a page snapshot. Keep a poster view
-beneath the player, or supply a poster as the curl content. The sample uses a
-bundled clip and still image; the library itself has no media-player dependency.</p>
+<p>A turn draws the page's last snapshot, so video stops at a still frame while
+the page curls. Depending on the platform, the snapshot holds a video frame
+or nothing from the native video layer. Keep a poster view beneath the player,
+or supply a poster as the curl content. The sample uses a bundled clip and
+still image; the library itself has no media-player dependency.</p>
 <h2 id="interaction-settings">Interaction settings</h2>
 <ul>
-<li><code>LockedEdge</code> or <code>LockedAnchor</code> chooses the stationary edge or pinned corner.</li>
+<li><code>LockedAnchor</code> chooses the stationary edge or pinned corner.</li>
 <li><code>PageChangeThreshold</code> controls the travel required to commit on release.</li>
 <li><code>FlickEnabled</code> allows a quick gesture to finish sooner.</li>
 <li><code>ReduceMotion</code> completes releases and commands without settling animation.</li>

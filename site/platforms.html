@@ -112,6 +112,64 @@
 </table>
 <p>Minimum OS values come from the projects. A compile target such as
 <code>net10.0-windows10.0.19041.0</code> is not the minimum runtime OS version.</p>
+<h2 id="frame-pacing">Frame pacing</h2>
+<p>Turns settle on the display's own clock (display link, Choreographer or
+CompositionTarget) at up to 60 frames per second, and no loop runs while the
+page is idle. To let a view follow 90 and 120 Hz screens, set
+<code>PreferHighRefreshRate</code> to <code>true</code> on the <code>PageTurnView</code> (or on
+<code>PageCurlView.Renderer</code> and <code>PageSpreadView.Overlay</code>). Turns then run at up to
+120 frames per second, which uses more battery; 60 Hz screens are unaffected,
+and a change applies from the next turn.</p>
+<pre><code class="lang-csharp">var view = new PageTurnView { PreferHighRefreshRate = true };
+</code></pre>
+<p>iPhone apps must also set the <code>CADisableMinimumFrameDurationOnPhone</code>
+Info.plist key to <code>true</code>; iOS keeps an app at 60 Hz without it. iPad and Mac
+need no key. On Android, frames follow the display's current refresh rate.
+The default stays at 60: after device measurements on iPhone and Android the
+maintainer kept it, so 120 Hz is an opt-in.</p>
+<h2 id="rendering-choices">Rendering choices</h2>
+<p>Version 0.2.0 adds these choices. Their defaults draw as 0.1.2 did; the
+library may change what <code>Auto</code> means once device measurements justify it,
+so set an explicit value if you need a fixed behavior.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th><code>Auto</code> today</th>
+<th>Other values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PageCurlOptions.Tessellation</code></td>
+<td><code>Grid</code> (64 by 64 mesh) on GPU views; adaptive on CPU drawing</td>
+<td><code>Grid</code>, <code>Adaptive</code> (strips and wedges that follow the curl, about a twentieth of the vertices)</td>
+</tr>
+<tr>
+<td><code>PageTurnView.RenderBackend</code> (needs <code>UsePageCurl()</code>)</td>
+<td>GPU, switching once to CPU drawing when the GPU view fails</td>
+<td><code>Gpu</code> (no fallback), <code>Software</code> (always CPU; turns in motion at half resolution)</td>
+</tr>
+<tr>
+<td><code>PageTurnView.GpuApi</code> (needs <code>UsePageCurl()</code>)</td>
+<td>SkiaSharp's view: OpenGL ES on iOS, Metal on Mac Catalyst, OpenGL on Android, ANGLE on Windows</td>
+<td><code>OpenGL</code> (SkiaSharp's view), <code>Metal</code> (iOS and Mac Catalyst; ignored elsewhere)</td>
+</tr>
+<tr>
+<td><code>PageTurnView.LightingQuality</code></td>
+<td><code>Vertex</code> (per-vertex shading)</td>
+<td><code>Shader</code> (GPU highlight and shadows; CPU drawing keeps per-vertex shading)</td>
+</tr>
+</tbody>
+</table>
+<p><code>ActiveRenderBackend</code>, <code>ActiveTessellation</code> and <code>ActiveLightingQuality</code> report
+what a view actually draws with. <code>PageCurlView.Renderer</code> and
+<code>PageSpreadView.Overlay</code> expose the same properties. Adaptive meshes, Metal and
+shader lighting have device numbers from an iPhone 17 Pro, an iPhone 12, a
+Galaxy S24 and a Mac, but no mid-range Android phone, no iPhone with an A13 or
+older chip and no Windows run; measure them on your own devices before
+enabling them. See the
+<a href="https://github.com/mariusmuntean/PageCurl/blob/master/docs/releases/0.2.0.md">0.2.0 release notes</a>.</p>
 <h2 id="before-shipping-your-reader">Before shipping your reader</h2>
 <p>Test on your supported hardware and OS versions. Measure frame pacing, memory
 and texture lifetime during long reading sessions, particularly on low-end

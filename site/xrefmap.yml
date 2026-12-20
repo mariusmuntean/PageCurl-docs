@@ -439,6 +439,78 @@ references:
   fullName.vb: PageCurl.Core.MeshVertex.<>
   nameWithType: MeshVertex.operator !=
   nameWithType.vb: MeshVertex.<>
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer
+  name: PageAdaptiveMeshBuffer
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html
+  commentId: T:PageCurl.Core.PageAdaptiveMeshBuffer
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer
+  nameWithType: PageAdaptiveMeshBuffer
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.#ctor
+  name: PageAdaptiveMeshBuffer()
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer__ctor
+  commentId: M:PageCurl.Core.PageAdaptiveMeshBuffer.#ctor
+  name.vb: New()
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.PageAdaptiveMeshBuffer()
+  fullName.vb: PageCurl.Core.PageAdaptiveMeshBuffer.New()
+  nameWithType: PageAdaptiveMeshBuffer.PageAdaptiveMeshBuffer()
+  nameWithType.vb: PageAdaptiveMeshBuffer.New()
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.#ctor*
+  name: PageAdaptiveMeshBuffer
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer__ctor_
+  commentId: Overload:PageCurl.Core.PageAdaptiveMeshBuffer.#ctor
+  name.vb: New
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.PageAdaptiveMeshBuffer
+  fullName.vb: PageCurl.Core.PageAdaptiveMeshBuffer.New
+  nameWithType: PageAdaptiveMeshBuffer.PageAdaptiveMeshBuffer
+  nameWithType.vb: PageAdaptiveMeshBuffer.New
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount
+  name: BackVertexCount
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_BackVertexCount
+  commentId: P:PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount
+  nameWithType: PageAdaptiveMeshBuffer.BackVertexCount
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount*
+  name: BackVertexCount
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_BackVertexCount_
+  commentId: Overload:PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertexCount
+  nameWithType: PageAdaptiveMeshBuffer.BackVertexCount
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices
+  name: BackVertices
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_BackVertices
+  commentId: P:PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices
+  nameWithType: PageAdaptiveMeshBuffer.BackVertices
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices*
+  name: BackVertices
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_BackVertices_
+  commentId: Overload:PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.BackVertices
+  nameWithType: PageAdaptiveMeshBuffer.BackVertices
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount
+  name: FrontVertexCount
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_FrontVertexCount
+  commentId: P:PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount
+  nameWithType: PageAdaptiveMeshBuffer.FrontVertexCount
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount*
+  name: FrontVertexCount
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_FrontVertexCount_
+  commentId: Overload:PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertexCount
+  nameWithType: PageAdaptiveMeshBuffer.FrontVertexCount
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices
+  name: FrontVertices
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_FrontVertices
+  commentId: P:PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices
+  nameWithType: PageAdaptiveMeshBuffer.FrontVertices
+- uid: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices*
+  name: FrontVertices
+  href: api/PageCurl.Core.PageAdaptiveMeshBuffer.html#PageCurl_Core_PageAdaptiveMeshBuffer_FrontVertices_
+  commentId: Overload:PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices
+  fullName: PageCurl.Core.PageAdaptiveMeshBuffer.FrontVertices
+  nameWithType: PageAdaptiveMeshBuffer.FrontVertices
 - uid: PageCurl.Core.PageAnchor
   name: PageAnchor
   href: api/PageCurl.Core.PageAnchor.html
@@ -871,6 +943,18 @@ references:
   commentId: Overload:PageCurl.Core.PageCurlGeometry.Build
   fullName: PageCurl.Core.PageCurlGeometry.Build
   nameWithType: PageCurlGeometry.Build
+- uid: PageCurl.Core.PageCurlGeometry.BuildAdaptive(PageCurl.Core.PageAdaptiveMeshBuffer,System.Numerics.Vector2,PageCurl.Core.CurlPose,PageCurl.Core.PageCurlOptions)
+  name: BuildAdaptive(PageAdaptiveMeshBuffer, Vector2, CurlPose, PageCurlOptions)
+  href: api/PageCurl.Core.PageCurlGeometry.html#PageCurl_Core_PageCurlGeometry_BuildAdaptive_PageCurl_Core_PageAdaptiveMeshBuffer_System_Numerics_Vector2_PageCurl_Core_CurlPose_PageCurl_Core_PageCurlOptions_
+  commentId: M:PageCurl.Core.PageCurlGeometry.BuildAdaptive(PageCurl.Core.PageAdaptiveMeshBuffer,System.Numerics.Vector2,PageCurl.Core.CurlPose,PageCurl.Core.PageCurlOptions)
+  fullName: PageCurl.Core.PageCurlGeometry.BuildAdaptive(PageCurl.Core.PageAdaptiveMeshBuffer, System.Numerics.Vector2, PageCurl.Core.CurlPose, PageCurl.Core.PageCurlOptions)
+  nameWithType: PageCurlGeometry.BuildAdaptive(PageAdaptiveMeshBuffer, Vector2, CurlPose, PageCurlOptions)
+- uid: PageCurl.Core.PageCurlGeometry.BuildAdaptive*
+  name: BuildAdaptive
+  href: api/PageCurl.Core.PageCurlGeometry.html#PageCurl_Core_PageCurlGeometry_BuildAdaptive_
+  commentId: Overload:PageCurl.Core.PageCurlGeometry.BuildAdaptive
+  fullName: PageCurl.Core.PageCurlGeometry.BuildAdaptive
+  nameWithType: PageCurlGeometry.BuildAdaptive
 - uid: PageCurl.Core.PageCurlGeometry.ComputePose(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2,PageCurl.Core.PageEdge,PageCurl.Core.PageEdge,PageCurl.Core.PageTurnDirection,System.Single,PageCurl.Core.PageCurlOptions)
   name: ComputePose(Vector2, Vector2, Vector2, PageEdge, PageEdge, PageTurnDirection, float, PageCurlOptions)
   href: api/PageCurl.Core.PageCurlGeometry.html#PageCurl_Core_PageCurlGeometry_ComputePose_System_Numerics_Vector2_System_Numerics_Vector2_System_Numerics_Vector2_PageCurl_Core_PageEdge_PageCurl_Core_PageEdge_PageCurl_Core_PageTurnDirection_System_Single_PageCurl_Core_PageCurlOptions_
@@ -1021,6 +1105,18 @@ references:
   commentId: Overload:PageCurl.Core.PageCurlOptions.SpringFrequency
   fullName: PageCurl.Core.PageCurlOptions.SpringFrequency
   nameWithType: PageCurlOptions.SpringFrequency
+- uid: PageCurl.Core.PageCurlOptions.Tessellation
+  name: Tessellation
+  href: api/PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_Tessellation
+  commentId: P:PageCurl.Core.PageCurlOptions.Tessellation
+  fullName: PageCurl.Core.PageCurlOptions.Tessellation
+  nameWithType: PageCurlOptions.Tessellation
+- uid: PageCurl.Core.PageCurlOptions.Tessellation*
+  name: Tessellation
+  href: api/PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_Tessellation_
+  commentId: Overload:PageCurl.Core.PageCurlOptions.Tessellation
+  fullName: PageCurl.Core.PageCurlOptions.Tessellation
+  nameWithType: PageCurlOptions.Tessellation
 - uid: PageCurl.Core.PageCurlOptions.TurnAcrossHinge
   name: TurnAcrossHinge
   href: api/PageCurl.Core.PageCurlOptions.html#PageCurl_Core_PageCurlOptions_TurnAcrossHinge
@@ -1165,6 +1261,30 @@ references:
   commentId: Overload:PageCurl.Core.PageMeshBuffer.FrontVertices
   fullName: PageCurl.Core.PageMeshBuffer.FrontVertices
   nameWithType: PageMeshBuffer.FrontVertices
+- uid: PageCurl.Core.PageMeshTessellation
+  name: PageMeshTessellation
+  href: api/PageCurl.Core.PageMeshTessellation.html
+  commentId: T:PageCurl.Core.PageMeshTessellation
+  fullName: PageCurl.Core.PageMeshTessellation
+  nameWithType: PageMeshTessellation
+- uid: PageCurl.Core.PageMeshTessellation.Adaptive
+  name: Adaptive
+  href: api/PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Adaptive
+  commentId: F:PageCurl.Core.PageMeshTessellation.Adaptive
+  fullName: PageCurl.Core.PageMeshTessellation.Adaptive
+  nameWithType: PageMeshTessellation.Adaptive
+- uid: PageCurl.Core.PageMeshTessellation.Auto
+  name: Auto
+  href: api/PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Auto
+  commentId: F:PageCurl.Core.PageMeshTessellation.Auto
+  fullName: PageCurl.Core.PageMeshTessellation.Auto
+  nameWithType: PageMeshTessellation.Auto
+- uid: PageCurl.Core.PageMeshTessellation.Grid
+  name: Grid
+  href: api/PageCurl.Core.PageMeshTessellation.html#PageCurl_Core_PageMeshTessellation_Grid
+  commentId: F:PageCurl.Core.PageMeshTessellation.Grid
+  fullName: PageCurl.Core.PageMeshTessellation.Grid
+  nameWithType: PageMeshTessellation.Grid
 - uid: PageCurl.Core.PageNavigationState
   name: PageNavigationState
   href: api/PageCurl.Core.PageNavigationState.html
@@ -2287,6 +2407,24 @@ references:
   commentId: Overload:PageCurl.Maui.PageContentSnapshotter.CaptureAsync
   fullName: PageCurl.Maui.PageContentSnapshotter.CaptureAsync
   nameWithType: PageContentSnapshotter.CaptureAsync
+- uid: PageCurl.Maui.PageCurlAppBuilderExtensions
+  name: PageCurlAppBuilderExtensions
+  href: api/PageCurl.Maui.PageCurlAppBuilderExtensions.html
+  commentId: T:PageCurl.Maui.PageCurlAppBuilderExtensions
+  fullName: PageCurl.Maui.PageCurlAppBuilderExtensions
+  nameWithType: PageCurlAppBuilderExtensions
+- uid: PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl(Microsoft.Maui.Hosting.MauiAppBuilder)
+  name: UsePageCurl(MauiAppBuilder)
+  href: api/PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_Microsoft_Maui_Hosting_MauiAppBuilder_
+  commentId: M:PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl(Microsoft.Maui.Hosting.MauiAppBuilder)
+  fullName: PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl(Microsoft.Maui.Hosting.MauiAppBuilder)
+  nameWithType: PageCurlAppBuilderExtensions.UsePageCurl(MauiAppBuilder)
+- uid: PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl*
+  name: UsePageCurl
+  href: api/PageCurl.Maui.PageCurlAppBuilderExtensions.html#PageCurl_Maui_PageCurlAppBuilderExtensions_UsePageCurl_
+  commentId: Overload:PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl
+  fullName: PageCurl.Maui.PageCurlAppBuilderExtensions.UsePageCurl
+  nameWithType: PageCurlAppBuilderExtensions.UsePageCurl
 - uid: PageCurl.Maui.PageCurlView
   name: PageCurlView
   href: api/PageCurl.Maui.PageCurlView.html
@@ -2659,6 +2797,78 @@ references:
   commentId: F:PageCurl.Maui.PageCurlView.UnderPageImageProperty
   fullName: PageCurl.Maui.PageCurlView.UnderPageImageProperty
   nameWithType: PageCurlView.UnderPageImageProperty
+- uid: PageCurl.Maui.PageGpuApi
+  name: PageGpuApi
+  href: api/PageCurl.Maui.PageGpuApi.html
+  commentId: T:PageCurl.Maui.PageGpuApi
+  fullName: PageCurl.Maui.PageGpuApi
+  nameWithType: PageGpuApi
+- uid: PageCurl.Maui.PageGpuApi.Auto
+  name: Auto
+  href: api/PageCurl.Maui.PageGpuApi.html#PageCurl_Maui_PageGpuApi_Auto
+  commentId: F:PageCurl.Maui.PageGpuApi.Auto
+  fullName: PageCurl.Maui.PageGpuApi.Auto
+  nameWithType: PageGpuApi.Auto
+- uid: PageCurl.Maui.PageGpuApi.Metal
+  name: Metal
+  href: api/PageCurl.Maui.PageGpuApi.html#PageCurl_Maui_PageGpuApi_Metal
+  commentId: F:PageCurl.Maui.PageGpuApi.Metal
+  fullName: PageCurl.Maui.PageGpuApi.Metal
+  nameWithType: PageGpuApi.Metal
+- uid: PageCurl.Maui.PageGpuApi.OpenGL
+  name: OpenGL
+  href: api/PageCurl.Maui.PageGpuApi.html#PageCurl_Maui_PageGpuApi_OpenGL
+  commentId: F:PageCurl.Maui.PageGpuApi.OpenGL
+  fullName: PageCurl.Maui.PageGpuApi.OpenGL
+  nameWithType: PageGpuApi.OpenGL
+- uid: PageCurl.Maui.PageLightingQuality
+  name: PageLightingQuality
+  href: api/PageCurl.Maui.PageLightingQuality.html
+  commentId: T:PageCurl.Maui.PageLightingQuality
+  fullName: PageCurl.Maui.PageLightingQuality
+  nameWithType: PageLightingQuality
+- uid: PageCurl.Maui.PageLightingQuality.Auto
+  name: Auto
+  href: api/PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Auto
+  commentId: F:PageCurl.Maui.PageLightingQuality.Auto
+  fullName: PageCurl.Maui.PageLightingQuality.Auto
+  nameWithType: PageLightingQuality.Auto
+- uid: PageCurl.Maui.PageLightingQuality.Shader
+  name: Shader
+  href: api/PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Shader
+  commentId: F:PageCurl.Maui.PageLightingQuality.Shader
+  fullName: PageCurl.Maui.PageLightingQuality.Shader
+  nameWithType: PageLightingQuality.Shader
+- uid: PageCurl.Maui.PageLightingQuality.Vertex
+  name: Vertex
+  href: api/PageCurl.Maui.PageLightingQuality.html#PageCurl_Maui_PageLightingQuality_Vertex
+  commentId: F:PageCurl.Maui.PageLightingQuality.Vertex
+  fullName: PageCurl.Maui.PageLightingQuality.Vertex
+  nameWithType: PageLightingQuality.Vertex
+- uid: PageCurl.Maui.PageRenderBackend
+  name: PageRenderBackend
+  href: api/PageCurl.Maui.PageRenderBackend.html
+  commentId: T:PageCurl.Maui.PageRenderBackend
+  fullName: PageCurl.Maui.PageRenderBackend
+  nameWithType: PageRenderBackend
+- uid: PageCurl.Maui.PageRenderBackend.Auto
+  name: Auto
+  href: api/PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Auto
+  commentId: F:PageCurl.Maui.PageRenderBackend.Auto
+  fullName: PageCurl.Maui.PageRenderBackend.Auto
+  nameWithType: PageRenderBackend.Auto
+- uid: PageCurl.Maui.PageRenderBackend.Gpu
+  name: Gpu
+  href: api/PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Gpu
+  commentId: F:PageCurl.Maui.PageRenderBackend.Gpu
+  fullName: PageCurl.Maui.PageRenderBackend.Gpu
+  nameWithType: PageRenderBackend.Gpu
+- uid: PageCurl.Maui.PageRenderBackend.Software
+  name: Software
+  href: api/PageCurl.Maui.PageRenderBackend.html#PageCurl_Maui_PageRenderBackend_Software
+  commentId: F:PageCurl.Maui.PageRenderBackend.Software
+  fullName: PageCurl.Maui.PageRenderBackend.Software
+  nameWithType: PageRenderBackend.Software
 - uid: PageCurl.Maui.PageSnapshotFailedEventArgs
   name: PageSnapshotFailedEventArgs
   href: api/PageCurl.Maui.PageSnapshotFailedEventArgs.html
@@ -3406,6 +3616,48 @@ references:
   fullName.vb: PageCurl.Maui.PageTurnView.New
   nameWithType: PageTurnView.PageTurnView
   nameWithType.vb: PageTurnView.New
+- uid: PageCurl.Maui.PageTurnView.ActiveLightingQuality
+  name: ActiveLightingQuality
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveLightingQuality
+  commentId: P:PageCurl.Maui.PageTurnView.ActiveLightingQuality
+  fullName: PageCurl.Maui.PageTurnView.ActiveLightingQuality
+  nameWithType: PageTurnView.ActiveLightingQuality
+- uid: PageCurl.Maui.PageTurnView.ActiveLightingQuality*
+  name: ActiveLightingQuality
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveLightingQuality_
+  commentId: Overload:PageCurl.Maui.PageTurnView.ActiveLightingQuality
+  fullName: PageCurl.Maui.PageTurnView.ActiveLightingQuality
+  nameWithType: PageTurnView.ActiveLightingQuality
+- uid: PageCurl.Maui.PageTurnView.ActiveRenderBackend
+  name: ActiveRenderBackend
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveRenderBackend
+  commentId: P:PageCurl.Maui.PageTurnView.ActiveRenderBackend
+  fullName: PageCurl.Maui.PageTurnView.ActiveRenderBackend
+  nameWithType: PageTurnView.ActiveRenderBackend
+- uid: PageCurl.Maui.PageTurnView.ActiveRenderBackend*
+  name: ActiveRenderBackend
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveRenderBackend_
+  commentId: Overload:PageCurl.Maui.PageTurnView.ActiveRenderBackend
+  fullName: PageCurl.Maui.PageTurnView.ActiveRenderBackend
+  nameWithType: PageTurnView.ActiveRenderBackend
+- uid: PageCurl.Maui.PageTurnView.ActiveRenderBackendProperty
+  name: ActiveRenderBackendProperty
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveRenderBackendProperty
+  commentId: F:PageCurl.Maui.PageTurnView.ActiveRenderBackendProperty
+  fullName: PageCurl.Maui.PageTurnView.ActiveRenderBackendProperty
+  nameWithType: PageTurnView.ActiveRenderBackendProperty
+- uid: PageCurl.Maui.PageTurnView.ActiveTessellation
+  name: ActiveTessellation
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveTessellation
+  commentId: P:PageCurl.Maui.PageTurnView.ActiveTessellation
+  fullName: PageCurl.Maui.PageTurnView.ActiveTessellation
+  nameWithType: PageTurnView.ActiveTessellation
+- uid: PageCurl.Maui.PageTurnView.ActiveTessellation*
+  name: ActiveTessellation
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ActiveTessellation_
+  commentId: Overload:PageCurl.Maui.PageTurnView.ActiveTessellation
+  fullName: PageCurl.Maui.PageTurnView.ActiveTessellation
+  nameWithType: PageTurnView.ActiveTessellation
 - uid: PageCurl.Maui.PageTurnView.BackImage
   name: BackImage
   href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_BackImage
@@ -3574,6 +3826,24 @@ references:
   commentId: F:PageCurl.Maui.PageTurnView.FrontImageProperty
   fullName: PageCurl.Maui.PageTurnView.FrontImageProperty
   nameWithType: PageTurnView.FrontImageProperty
+- uid: PageCurl.Maui.PageTurnView.GpuApi
+  name: GpuApi
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_GpuApi
+  commentId: P:PageCurl.Maui.PageTurnView.GpuApi
+  fullName: PageCurl.Maui.PageTurnView.GpuApi
+  nameWithType: PageTurnView.GpuApi
+- uid: PageCurl.Maui.PageTurnView.GpuApi*
+  name: GpuApi
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_GpuApi_
+  commentId: Overload:PageCurl.Maui.PageTurnView.GpuApi
+  fullName: PageCurl.Maui.PageTurnView.GpuApi
+  nameWithType: PageTurnView.GpuApi
+- uid: PageCurl.Maui.PageTurnView.GpuApiProperty
+  name: GpuApiProperty
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_GpuApiProperty
+  commentId: F:PageCurl.Maui.PageTurnView.GpuApiProperty
+  fullName: PageCurl.Maui.PageTurnView.GpuApiProperty
+  nameWithType: PageTurnView.GpuApiProperty
 - uid: PageCurl.Maui.PageTurnView.LastCanvasSize
   name: LastCanvasSize
   href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_LastCanvasSize
@@ -3598,6 +3868,24 @@ references:
   commentId: Overload:PageCurl.Maui.PageTurnView.LastContentViewport
   fullName: PageCurl.Maui.PageTurnView.LastContentViewport
   nameWithType: PageTurnView.LastContentViewport
+- uid: PageCurl.Maui.PageTurnView.LightingQuality
+  name: LightingQuality
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_LightingQuality
+  commentId: P:PageCurl.Maui.PageTurnView.LightingQuality
+  fullName: PageCurl.Maui.PageTurnView.LightingQuality
+  nameWithType: PageTurnView.LightingQuality
+- uid: PageCurl.Maui.PageTurnView.LightingQuality*
+  name: LightingQuality
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_LightingQuality_
+  commentId: Overload:PageCurl.Maui.PageTurnView.LightingQuality
+  fullName: PageCurl.Maui.PageTurnView.LightingQuality
+  nameWithType: PageTurnView.LightingQuality
+- uid: PageCurl.Maui.PageTurnView.LightingQualityProperty
+  name: LightingQualityProperty
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_LightingQualityProperty
+  commentId: F:PageCurl.Maui.PageTurnView.LightingQualityProperty
+  fullName: PageCurl.Maui.PageTurnView.LightingQualityProperty
+  nameWithType: PageTurnView.LightingQualityProperty
 - uid: PageCurl.Maui.PageTurnView.LockedAnchor
   name: LockedAnchor
   href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_LockedAnchor
@@ -3763,6 +4051,24 @@ references:
   commentId: Overload:PageCurl.Maui.PageTurnView.PerformanceSnapshot
   fullName: PageCurl.Maui.PageTurnView.PerformanceSnapshot
   nameWithType: PageTurnView.PerformanceSnapshot
+- uid: PageCurl.Maui.PageTurnView.PreferHighRefreshRate
+  name: PreferHighRefreshRate
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_PreferHighRefreshRate
+  commentId: P:PageCurl.Maui.PageTurnView.PreferHighRefreshRate
+  fullName: PageCurl.Maui.PageTurnView.PreferHighRefreshRate
+  nameWithType: PageTurnView.PreferHighRefreshRate
+- uid: PageCurl.Maui.PageTurnView.PreferHighRefreshRate*
+  name: PreferHighRefreshRate
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_PreferHighRefreshRate_
+  commentId: Overload:PageCurl.Maui.PageTurnView.PreferHighRefreshRate
+  fullName: PageCurl.Maui.PageTurnView.PreferHighRefreshRate
+  nameWithType: PageTurnView.PreferHighRefreshRate
+- uid: PageCurl.Maui.PageTurnView.PreferHighRefreshRateProperty
+  name: PreferHighRefreshRateProperty
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_PreferHighRefreshRateProperty
+  commentId: F:PageCurl.Maui.PageTurnView.PreferHighRefreshRateProperty
+  fullName: PageCurl.Maui.PageTurnView.PreferHighRefreshRateProperty
+  nameWithType: PageTurnView.PreferHighRefreshRateProperty
 - uid: PageCurl.Maui.PageTurnView.PreviousPageImage
   name: PreviousPageImage
   href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_PreviousPageImage
@@ -3799,6 +4105,24 @@ references:
   commentId: F:PageCurl.Maui.PageTurnView.ReduceMotionProperty
   fullName: PageCurl.Maui.PageTurnView.ReduceMotionProperty
   nameWithType: PageTurnView.ReduceMotionProperty
+- uid: PageCurl.Maui.PageTurnView.RenderBackend
+  name: RenderBackend
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_RenderBackend
+  commentId: P:PageCurl.Maui.PageTurnView.RenderBackend
+  fullName: PageCurl.Maui.PageTurnView.RenderBackend
+  nameWithType: PageTurnView.RenderBackend
+- uid: PageCurl.Maui.PageTurnView.RenderBackend*
+  name: RenderBackend
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_RenderBackend_
+  commentId: Overload:PageCurl.Maui.PageTurnView.RenderBackend
+  fullName: PageCurl.Maui.PageTurnView.RenderBackend
+  nameWithType: PageTurnView.RenderBackend
+- uid: PageCurl.Maui.PageTurnView.RenderBackendProperty
+  name: RenderBackendProperty
+  href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_RenderBackendProperty
+  commentId: F:PageCurl.Maui.PageTurnView.RenderBackendProperty
+  fullName: PageCurl.Maui.PageTurnView.RenderBackendProperty
+  nameWithType: PageTurnView.RenderBackendProperty
 - uid: PageCurl.Maui.PageTurnView.ResetPerformanceSnapshot
   name: ResetPerformanceSnapshot()
   href: api/PageCurl.Maui.PageTurnView.html#PageCurl_Maui_PageTurnView_ResetPerformanceSnapshot
